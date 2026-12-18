@@ -1,0 +1,6 @@
+securepdf
+*.o
+*.out
+*.dSYM/
+*~
+.DS_Store
